@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "addin",
+	"id": "dd7b5170-8988-469c-ab38-613977d10dc2",
+	"author": "",
+	"description": {
+		"": "Combine into new body: joins all bodies or the selected bodies into a new body, keeping the original bodies. / Combiner en nouveau corps : réunit tous les corps ou les corps sélectionnés dans un nouveau corps, en conservant les corps d'origine."
+	},
+	"version": "2.0.0",
+	"runOnStartup": true,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": "AddInIcon.svg"
+}
